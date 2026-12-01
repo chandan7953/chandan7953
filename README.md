@@ -1,16 +1,24 @@
-## Hi there 👋
+## Hi, I'm Chandan Singh 👋
 
-<!--
-**chandan7953/chandan7953** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 **Trainee – Technology @ Bajaj Finserv**  
+🎓 **CDAC-Certified PGCP-MC @ Sunbeam**
 
-Here are some ideas to get you started:
+I'm a software developer passionate about building scalable web applications, backend systems, and mobile applications. I enjoy exploring new technologies, solving real-world problems, and continuously improving my development skills.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 Tech Stack
+- **Languages:** Java, C++, JavaScript
+- **Backend:** Spring Boot, Node.js, Express.js, REST APIs, Microservices
+- **Frontend:** React.js, HTML, CSS, Tailwind CSS
+- **Mobile:** Android, React Native
+- **Database:** MongoDB, MySQL
+- **Tools:** Git, GitHub, Postman, Docker
+- **Exploring:** Generative AI, AI-powered applications
+
+### 🎯 Currently
+- Working as a **Trainee – Technology at Bajaj Finserv**
+- Exploring **Spring Boot Microservices & Full-Stack Development**
+- Building projects and learning new technologies
+- Exploring **Generative AI** and modern software architecture
+
+### 🤝 Let's Connect
+Always open to learning, collaborating, and building something meaningful with technology.
